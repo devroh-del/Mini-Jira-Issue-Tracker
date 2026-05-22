@@ -73,7 +73,7 @@ export default function App() {
         title,
         assignee: assignee.trim() || 'Unassigned',
         priority,
-        status,
+        status: 'backlog',
       };
       setTasks([...tasks, newTask]);
     }

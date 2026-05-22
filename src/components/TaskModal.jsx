@@ -65,6 +65,7 @@ export default function TaskModal({
                 onChange={(e) => setStatus(e.target.value)}
                 className="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-100 focus:outline-none focus:border-blue-500"
               >
+                <option value="backlog">Backlog</option>
                 <option value="todo">Todo</option>
                 <option value="in-progress">In Progress</option>
                 <option value="done">Done</option>

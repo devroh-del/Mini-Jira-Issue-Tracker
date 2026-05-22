@@ -57,6 +57,15 @@ export default function TaskCard({ task, index, maxIndex, onEdit, onDelete, onMo
             ▼
           </button>
 
+          {task.status !== 'backlog' && (
+            <button 
+              onClick={() =>(task.id, task.status === 'done' ? 'in-progress' : 'todo')}
+              className="px-1.5 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-blue-400 text-[11px] font-bold ml-1"
+              title="Move stage back"
+            >
+              ‹
+            </button>
+          )}
           {task.status !== 'todo' && (
             <button 
               onClick={() => onChangeStatus(task.id, task.status === 'done' ? 'in-progress' : 'todo')}

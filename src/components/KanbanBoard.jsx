@@ -3,7 +3,7 @@ import TaskCard from './TaskCard';
 
 export default function KanbanBoard({ filteredTasks, onEdit, onDelete, onMovePosition, onChangeStatus }) {
   const columns = [
-    {id: 'backlog', title: 'Backlof'},
+    {id: 'backlog', title: 'Backlog'},
     { id: 'todo', title: 'Todo' },
     { id: 'in-progress', title: 'In Progress' },
     { id: 'done', title: 'Done' },
